@@ -1,54 +1,42 @@
 [简体中文](README.md) · **English**
 
-![Hajimi · Android + Windows   /   Device link](assets/banner.svg)
+![Hajimi · Personal assistant   /   Android + Windows](assets/banner.svg)
 
 # Hajimi
 
-Check whether your PC is online from Android and review alerts from the Windows tray. Server monitoring is optional.
+I wanted to step away from my computer, check on a running task from my phone and jot down what to do next. Back at my desk, I often need a line of text I just copied on Android. Hajimi is the **personal assistant I built for Android and Windows** to handle those small jobs.
+
+On the phone, Watchtower (哨塔) shows devices and alerts, Rumi (如蜜) holds my daily notes and tasks, and Hub (中枢) brings settings and AI usage together. The Windows app stays in the system tray.
 
 ![Hajimi · Interface tour](assets/tour.gif)
 
-> Windows and Android views appear side by side. Devices are unpaired. Addresses, ports and certificate fingerprints are masked.
+*Windows is on the left and Android on the right. The screens were captured separately with the devices unpaired.*
 
-**Full-size screenshots**  [Check desktop status](assets/view-1.png) · [Set clipboard visibility](assets/view-2.png) · [Inspect power controls](assets/view-3.png) · [Return to the dashboard](assets/view-4.png) · [Android · Home](assets/home.png) · [Android · Pairing](assets/link.png)
+## Keep track of the day
 
-## Features
+Add today’s tasks in Rumi. A long list can be reduced to one unfinished item at a time. Keep tasks local or connect Notion in settings.
 
-| Tool | What you can do |
-|---|---|
-| **Device link** | Pair by QR or six-digit code. Inspect CPU, memory and disk usage on the desktop and follow selected PC processes from Android. |
-| **Clipboard** | Select manual or automatic sync, set a visibility interval and inspect or clear history. Enable the privacy shield before sharing your screen. |
-| **Alerts** | Manage PC connectivity separately, filter unread items, errors or warnings and search titles and messages. |
-| **Server health** | Read a public Uptime Kuma page or configure a read-only VPS probe. Distinguish stale data from downtime. |
-| **Usage board** | Compare provider balances or usage, reset dates and refresh status where supported by each provider. |
-| **Daily notes** | Track routines and bedtime notes on Android. Organize local notes and export Markdown on Windows. Cross-device sync requires authorization. |
+For a short entry like “Finished the API this morning,” choose an energy level and add a line. Save a thought before bed and look back over the charts later. The Windows notes view lets you organize local entries and export Markdown.
 
-## First connection
+## Is the PC still busy?
 
-1. Connect both devices to a trusted local network. Open the device link screen on Windows and briefly reveal the pairing QR code.
-2. Scan it in the Android app and confirm the computer is yours. The phone pins the computer certificate fingerprint after pairing. Keep the code out of screenshots and messages.
-3. Minimize the desktop window and check the connection on the phone. Take the PC offline briefly, then reconnect and review state changes and alert history. Notifications depend on permissions and alert settings.
+Connect both devices to the same trusted local network. Reveal the pairing code in Device Link on Windows, then scan it or enter six digits on Android. The phone pins the computer’s certificate fingerprint. Basic pairing needs no server.
 
-## Choose what to monitor
-
-- **Two devices.** Basic pairing works without a VPS. The Windows client stays in the tray, and phone alerts are optional.
-- **Existing status page.** Select a public Uptime Kuma status page in the phone monitoring view or desktop device link screen. No admin credentials are needed. Stale readings and service outages have separate states.
-- **Self-hosted metrics.** An optional read-only Python probe collects server metrics. Provision access separately and hide hosts, addresses and alert contents in demos.
-
-## Requirements
-
-The phone app uses Kotlin and Jetpack Compose on Android 9 or later. The Windows app uses Qt 6. Authorize synchronization only with devices you trust.
-
-
-### Inside the app
+- **Watch a process.** Follow a batch converter while you are away. A process exit tells you when to check the result. The converter’s own log tells you whether it succeeded.
+- **Copy between devices.** Choose manual or automatic clipboard sync, set a visibility interval and clear history as needed. Turn on the privacy shield before sharing your screen.
+- **Review alerts.** A recovered connection still has a history. Filter unread items, warnings and errors or search message text.
 
 <p align="center">
-<a href="assets/view-1.png"><img src="assets/view-1.png" width="48%" alt="Check desktop status"></a>
-<a href="assets/view-4.png"><img src="assets/view-4.png" width="48%" alt="Return to the dashboard"></a>
+<a href="assets/home.png"><img src="assets/home.png" width="48%" alt="Android Watchtower"></a>
+<a href="assets/link.png"><img src="assets/link.png" width="48%" alt="Android pairing and process monitoring"></a>
 </p>
+
+## Optional services
+
+Hub shows balances, usage and reset dates where the AI provider exposes them. Connect a public Uptime Kuma status page to Watchtower, or use the optional read-only VPS probe for host metrics. Stale readings and offline services have separate states.
+
+[Device link](assets/view-1.png) · [Clipboard](assets/view-2.png) · [PC controls](assets/view-3.png) · [Dusk theme](assets/view-4.png)
 
 ---
 
-This preview contains documentation only. The walkthrough assumes an existing development build. No download is available here.
-
-[Security and privacy](SECURITY.md)
+This repository showcases the app. Source code and installers are not included. [Security and privacy](SECURITY.md)
