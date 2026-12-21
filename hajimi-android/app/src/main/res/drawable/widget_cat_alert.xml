@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 灰猫头像（复用启动图矢量造型，压缩为组件用 24dp 头部）。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="62"
+    android:viewportHeight="62">
+    <group android:translateX="-23" android:translateY="-21" android:pivotX="54" android:pivotY="54" android:rotation="0">
+        <path
+            android:fillColor="#FF808080"
+            android:pathData="M29,54 Q29,49 32,44 L32,35 Q32,29 37,31 L47,36 Q54,34.5 61,36 L71,31 Q76,29 76,35 L76,44 Q79,49 79,54 C79,66 68,72 54,72 C40,72 29,66 29,54 Z" />
+        <path
+            android:fillColor="#FFFFBEA6"
+            android:pathData="M36.5,42 L36.5,36.7 L42,39.5 Z M71.5,42 L71.5,36.7 L66,39.5 Z" />
+        <path android:fillColor="@android:color/transparent" android:strokeColor="#FFFAF7F1"
+            android:strokeWidth="3.4" android:strokeLineCap="round" android:strokeLineJoin="round"
+            android:pathData="M39,48 L46,46 M69,48 L62,46 M44,51 L44,53 M64,51 L64,53 M50,60 Q54,54 58,60" />
+    </group>
+</vector>

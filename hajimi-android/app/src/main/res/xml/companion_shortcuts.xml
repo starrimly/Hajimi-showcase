@@ -1,0 +1,5 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+  <shortcut android:shortcutId="companion_ask" android:shortcutShortLabel="@string/companion_ask"><intent android:action="com.starrim.andriodhajimi.companion.ask" android:targetPackage="com.starrim.andriodhajimi" android:targetClass="com.starrim.andriodhajimi.companion.CompanionActivity"/></shortcut>
+  <shortcut android:shortcutId="companion_scene" android:shortcutShortLabel="@string/companion_scene"><intent android:action="com.starrim.andriodhajimi.companion.scene" android:targetPackage="com.starrim.andriodhajimi" android:targetClass="com.starrim.andriodhajimi.companion.CompanionActivity"/></shortcut>
+  <shortcut android:shortcutId="companion_gear" android:shortcutShortLabel="@string/companion_gear"><intent android:action="com.starrim.andriodhajimi.companion.gear" android:targetPackage="com.starrim.andriodhajimi" android:targetClass="com.starrim.andriodhajimi.companion.CompanionActivity"/></shortcut>
+</shortcuts>

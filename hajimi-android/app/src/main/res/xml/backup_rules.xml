@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="file" path="quota_vault.enc" />
+    <exclude domain="file" path="quota_vault.enc.tmp" />
+    <exclude domain="file" path="rumi_notion_vault.enc" />
+    <exclude domain="file" path="rumi_notion_vault.enc.tmp" />
+</full-backup-content>

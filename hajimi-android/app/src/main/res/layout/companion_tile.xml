@@ -1,0 +1,8 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/companion_box" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/companion_bg" android:orientation="vertical" android:gravity="center_vertical" android:paddingHorizontal="16dp" android:paddingVertical="8dp">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Hajimi  ·  随行" android:textSize="13sp" android:textColor="#DBF2E6"/>
+    <TextView android:id="@+id/companion_refresh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="点击刷新 ↻" android:textColor="#D0F993" android:textSize="13sp" android:padding="6dp"/>
+  </LinearLayout>
+  <TextView android:id="@+id/companion_power" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:text="电量 · 温度" android:textSize="23sp" android:textStyle="bold" android:textColor="#FFFFFF"/>
+  <TextView android:id="@+id/companion_space" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:text="可用空间" android:layout_marginTop="4dp" android:textSize="13sp" android:textColor="#DBF2E6"/>
+</LinearLayout>

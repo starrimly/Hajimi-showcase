@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>assets/icons/hajimi_256.png</file>
+        <file>assets/icons/hajimi_tray_64.png</file>
+        <file>assets/icons/check_white.svg</file>
+        <file>assets/icons/check_navy.svg</file>
+    </qresource>
+</RCC>

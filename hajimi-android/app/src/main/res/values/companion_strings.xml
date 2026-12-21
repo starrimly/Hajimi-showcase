@@ -1,0 +1,7 @@
+<resources>
+    <string name="companion_name">随行 X8</string>
+    <string name="companion_ask">问问随行</string>
+    <string name="companion_scene">随行场景</string>
+    <string name="companion_gear">我的配件</string>
+    <string name="companion_brief">电量、温度与可用空间，点按刷新</string>
+</resources>

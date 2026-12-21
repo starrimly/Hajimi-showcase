@@ -1,16 +1,22 @@
-**简体中文** · [English](README.en.md)
+<h1 align="center">Hajimi // Personal Assistant</h1>
+<p align="center"><em>在手机上记事、查看电脑状态，回到桌前接着处理。</em></p>
+<p align="center">
+<img alt="platform Android + Windows" src="https://img.shields.io/badge/platform-Android%20%2B%20Windows-40566b?style=flat-square">
+<img alt="stack Compose + Qt 6" src="https://img.shields.io/badge/stack-Compose%20%2B%20Qt%206-52665e?style=flat-square">
+<img alt="license GPLv3" src="https://img.shields.io/badge/license-GPLv3-665c50?style=flat-square">
+</p>
+<p align="center">简体中文 &nbsp; / &nbsp; <a href="README.en.md">English</a></p>
+<p align="center"><a href="#features">功能</a> &nbsp; · &nbsp; <a href="#demo">演示</a> &nbsp; · &nbsp; <a href="#build">构建与测试</a> &nbsp; · &nbsp; <a href="#license">许可</a></p>
 
-![Hajimi · Personal assistant   /   Android + Windows](assets/banner.svg)
+<p align="center">
+<a href="assets/view-4.png"><img src="assets/view-4.png" width="92%" alt="Hajimi 4"></a>
+</p>
 
-# Hajimi
+<a id="features"></a>
 
 我想在离开电脑后，掏出手机就能知道手头的任务有没有跑完，顺手记下接下来要做的事。回到电脑前，还能把手机上刚复制的一段文字拿过来用。Hajimi 就是为这些琐事做的 **Android 和 Windows 双端个人助手**。
 
 手机上有三个常用入口。「哨塔」看设备和提醒，「如蜜」记自己的事，「中枢」管设置和 AI 额度。电脑端平时留在系统托盘里。
-
-![Hajimi · 界面演示](assets/tour.gif)
-
-*左边是 Windows 桌面端，右边是 Android 页面。两端分别采集，画面中没有建立配对。*
 
 ## 把手头的事记下来
 
@@ -37,6 +43,35 @@
 
 [设备互联](assets/view-1.png) · [安全剪贴板](assets/view-2.png) · [本机管理](assets/view-3.png) · [暮色主题](assets/view-4.png)
 
----
+<a id="demo"></a>
 
-这里只展示功能和界面，暂不提供源码或安装包。[安全与隐私](SECURITY.md)
+<details>
+<summary>演示 · GIF</summary>
+
+![Hajimi · 演示](assets/tour.gif)
+
+*左边是 Windows 桌面端，右边是 Android 页面。两端分别采集，画面中没有建立配对。*
+
+</details>
+
+<a id="build"></a>
+
+## 构建与测试
+
+[hajimi-android](hajimi-android) · [hajimi-desktop-qt6](hajimi-desktop-qt6) · [vps-probe](vps-probe)
+
+两端可独立编译。Android 端需要 JDK 17 和 Android SDK 35。Windows 端使用 Qt 6.6.2、MinGW、CMake、Ninja 和 OpenSSL 3。建议放在纯英文路径下。第三条命令只测试可选的 Python 探针。基础配对无需部署探针。设备维护工具和壁纸需另备。
+
+~~~powershell
+.\hajimi-android\gradlew.bat -p hajimi-android testDebugUnitTest assembleDebug
+.\hajimi-desktop-qt6\scripts\build_and_package.ps1 -SkipDeploy
+python -m unittest discover -s vps-probe -p "test_*.py"
+~~~
+
+<a id="license"></a>
+
+## 许可
+
+项目源码按 [GNU GPL v3.0](LICENSE)（GPL-3.0-only）发布。分发修改版时，请按许可提供对应源码。第三方组件保留各自的许可。
+
+[安全与隐私](SECURITY.md)

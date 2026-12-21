@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Strictly scoped temporary share cache for Send-to-Kindle HTML exports only -->
+    <cache-path
+        name="kindle_export"
+        path="kindle_export/" />
+</paths>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hajimi</string>
+    <string name="quota_widget_label">Hajimi AI 额度</string>
+    <string name="quota_widget_description">桌面 4×2 查看 DeepSeek 与 OpenCode 额度及一键刷新</string>
+</resources>
